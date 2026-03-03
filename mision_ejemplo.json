@@ -1,0 +1,7 @@
+{
+    "mission_id": "test_mission_001",
+    "mission_type": "analyze_web_vulnerability",
+    "mission_details": {
+        "target": "http://testphp.vulnweb.com/"
+    }
+}

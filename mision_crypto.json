@@ -1,0 +1,19 @@
+{
+  "mission_id": "test_mission_crypto_001",
+  "mission_type": "exploit",
+  "mission_details": {
+    "target": "10.0.0.50",
+    "ports": "443,110,143,995,993",
+    "description": "SSL/TLS cryptographic vulnerability assessment on mail server. Checks for weak key exchange, obsolete protocols (TLS 1.0/1.1), weak ciphers (RC4), and certificate issues.",
+    "tools": ["testssl", "nmap"],
+    "qualys_references": [
+      "QID: 38863 Weak SSL/TLS Key Exchange",
+      "QID: 38626 OpenSSL oracle padding vulnerability (CVE-2016-2107)",
+      "QID: 38794 TLSv1.1 Support",
+      "QID: 38628 TLSv1.0 Support",
+      "QID: 38601 Weak Cipher RC4",
+      "QID: 38170 CN Mismatch",
+      "QID: 38173 Signature Verification Failed"
+    ]
+  }
+}
