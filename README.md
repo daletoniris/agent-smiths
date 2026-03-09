@@ -1,6 +1,6 @@
 # Agent Smiths — Autonomous Security Agent
 
-MCP-based autonomous security agent that plans, executes, and reports on security missions using modular tools and LLM-powered analysis.
+ Autonomous security agent that plans, executes, and reports on security missions using modular tools and LLM-powered analysis.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Security](https://img.shields.io/badge/-Security-red?style=flat-square&logo=hackaday&logoColor=white)
